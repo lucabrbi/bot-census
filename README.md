@@ -1,12 +1,24 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+  <img alt="Bot Census: a live map of bots and AI agents on the public web" src="docs/banner-light.png">
+</picture>
+
 # Bot Census
 
-A live picture of bots and AI agents on the public web. Every dot is one real action from the last ten minutes. Nothing is simulated.
+A live picture of bots and AI agents on the public web. Every dot is one real action from the last ten minutes. Nothing is simulated. The banner above is the map itself, with its labels hidden and colours brightened.
 
 - **Orange**: AI coding agents such as Codex, Cursor, Devin and GitHub Copilot
 - **Blue**: bots that say they are bots
 - **Light blue** (dark blue in the dark theme): suspected bots, judged from behaviour
 - **Green**: probably people
 - **Grey**: unknown
+
+## How it works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagram-dark.png">
+  <img alt="Sources feed evidence, evidence leads to one of five verdicts, and the results fill five pages" src="docs/diagram-light.png">
+</picture>
 
 ## Run it
 
@@ -37,6 +49,29 @@ The map takes ten minutes to fill. On first start the program also samples 48 ro
 | Compare | Declared, suspected and modelled shares, with trends. Refuses unfair comparisons and says why |
 | Sources | Status, coverage, limits, licence and faults for every source |
 | Method | The evidence, its weights, and a continuous test of how well it works |
+
+**Compare**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/compare-dark.png">
+  <img alt="Compare page showing declared, suspected and modelled bot shares for each platform" src="docs/compare-light.png">
+</picture>
+
+**Sources**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/sources-dark.png">
+  <img alt="Sources page showing status, coverage and limits for each source" src="docs/sources-light.png">
+</picture>
+
+**Method**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/method-dark.png">
+  <img alt="Method page explaining how a verdict is reached and how often it is right" src="docs/method-light.png">
+</picture>
+
+Screenshots taken on 24 December 2026. Live figures will differ.
 
 ## What the figures mean
 
