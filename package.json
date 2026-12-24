@@ -1,0 +1,13 @@
+{
+  "name": "bot-census",
+  "version": "2.0.0",
+  "description": "Live map of bot and AI agent activity on the public web, one dot per real action.",
+  "author": "Luca Barbieri",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  }
+}

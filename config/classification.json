@@ -1,0 +1,25 @@
+{
+  "about": "Likelihood ratios for undeclared accounts: above 1 points to automation, below 1 to a person. 'measured' ratios come from comparing accounts that declare themselves bots with accounts that do not. 'judged' ratios are engineering estimates and should be replaced when evidence exists.",
+  "calibrated": { "date": "2026-12-24", "bluesky": { "declaredBots": 28, "undeclared": 1565 }, "wiki": { "flaggedBots": 32, "unflagged": 209 } },
+  "damping": 0.8,
+  "scale": 2.2,
+  "bands": { "insufficient": 20, "weak": 40, "moderate": 60, "strong": 80 },
+  "rules": { "suspectMinScore": 75, "suspectMinFamilies": 2, "humanMinScore": 60, "sensitivity": [61, 75, 85] },
+  "signals": {
+    "rate100":     { "lr": 12.7, "family": "volume",  "basis": "measured", "text": "Averages over 100 posts a day across its lifetime" },
+    "rate50":      { "lr": 5.2,  "family": "volume",  "basis": "measured", "text": "Averages over 50 posts a day across its lifetime" },
+    "rateLow":     { "lr": 0.46, "family": "volume",  "basis": "measured", "text": "Averages 20 posts a day or fewer" },
+    "nameHint":    { "lr": 17.8, "family": "profile", "basis": "measured", "text": "Name suggests a bot or feed" },
+    "descHint":    { "lr": 30.2, "family": "profile", "basis": "measured", "text": "Profile text says it is automated" },
+    "linkOnly":    { "lr": 3.2,  "family": "content", "basis": "measured", "text": "Every post seen carries a link" },
+    "noLang":      { "lr": 8.9,  "family": "client",  "basis": "measured", "text": "Posts carry no language, which normal apps set" },
+    "roundMs":     { "lr": 5.6,  "family": "client",  "basis": "measured", "text": "Timestamps are rounded to whole seconds" },
+    "langSet":     { "lr": 0.53, "family": "client",  "basis": "measured", "text": "Posts carry a language, as normal apps set" },
+    "reply":       { "lr": 0.29, "family": "social",  "basis": "measured", "text": "Replies to other people" },
+    "sectionEdit": { "lr": 0.03, "family": "client",  "basis": "measured", "text": "Edited one section by hand in the page editor" },
+    "burst":       { "lr": 8.2,  "family": "volume",  "basis": "measured", "text": "Sixty or more actions in ten minutes" },
+    "clockwork":   { "lr": 8,    "family": "timing",  "basis": "judged",   "text": "Acts at near-identical intervals" },
+    "toolBatch":   { "lr": 6,    "family": "client",  "basis": "judged",   "text": "Uses an external batch tool" },
+    "interactive": { "lr": 0.1,  "family": "client",  "basis": "judged",   "text": "Uses an editor that is operated by hand" }
+  }
+}
