@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
-  <img alt="Bot Census: a live map of bots and AI agents on the public web" src="docs/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/banner-dark.png">
+  <img alt="Bot Census: a live map of bots and AI agents on the public web" src="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/banner-light.png">
 </picture>
 
 # Bot Census
@@ -16,8 +16,8 @@ A live picture of bots and AI agents on the public web. Every dot is one real ac
 ## How it works
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/diagram-dark.png">
-  <img alt="Sources feed evidence, evidence leads to one of five verdicts, and the results fill five pages" src="docs/diagram-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/diagram-dark.png">
+  <img alt="Sources feed evidence, evidence leads to one of five verdicts, and the results fill five pages" src="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/diagram-light.png">
 </picture>
 
 ## Run it
@@ -53,22 +53,22 @@ The map takes ten minutes to fill. On first start the program also samples 48 ro
 **Compare**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/compare-dark.png">
-  <img alt="Compare page showing declared, suspected and modelled bot shares for each platform" src="docs/compare-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/compare-dark.png">
+  <img alt="Compare page showing declared, suspected and modelled bot shares for each platform" src="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/compare-light.png">
 </picture>
 
 **Sources**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/sources-dark.png">
-  <img alt="Sources page showing status, coverage and limits for each source" src="docs/sources-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/sources-dark.png">
+  <img alt="Sources page showing status, coverage and limits for each source" src="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/sources-light.png">
 </picture>
 
 **Method**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/method-dark.png">
-  <img alt="Method page explaining how a verdict is reached and how often it is right" src="docs/method-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/method-dark.png">
+  <img alt="Method page explaining how a verdict is reached and how often it is right" src="https://cdn.jsdelivr.net/gh/lucabrbi/bot-census@main/docs/method-light.png">
 </picture>
 
 Screenshots taken on 24 December 2026. Live figures will differ.
